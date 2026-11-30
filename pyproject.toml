@@ -47,8 +47,8 @@ gui = [
 playlistsmith-gui = "playlistsmith.gui:main"
 
 [project.urls]
-Homepage = "https://github.com/Programming-The-Next-Step-2026/playlistsmith"
-Issues = "https://github.com/Programming-The-Next-Step-2026/playlistsmith/issues"
+Homepage = "https://github.com/julianwuth/playlistsmith"
+Issues = "https://github.com/julianwuth/playlistsmith/issues"
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

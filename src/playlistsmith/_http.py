@@ -56,7 +56,7 @@ def _package_version() -> str:
 #: on can identify (and, if needed, contact) this client.
 USER_AGENT = (
     f"playlistsmith/{_package_version()} "
-    "(+https://github.com/Programming-The-Next-Step-2026/playlistsmith)"
+    "(+https://github.com/julianwuth/playlistsmith)"
 )
 
 

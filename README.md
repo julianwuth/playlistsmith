@@ -165,14 +165,14 @@ To use the package without cloning it, install the latest `main` straight from
 GitHub with `pip`:
 
 ```bash
-pip install "git+https://github.com/Programming-The-Next-Step-2026/playlistsmith.git"
+pip install "git+https://github.com/julianwuth/playlistsmith.git"
 ```
 
 To pull in the Streamlit GUI at the same time (see [Usage → GUI](#gui)), request
 the `[gui]` extra:
 
 ```bash
-pip install "playlistsmith[gui] @ git+https://github.com/Programming-The-Next-Step-2026/playlistsmith.git"
+pip install "playlistsmith[gui] @ git+https://github.com/julianwuth/playlistsmith.git"
 ```
 
 Pin a specific commit or tag by appending `@<ref>` to the URL, e.g.
