@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(gh pr merge *)",
+      "Bash(gh pr review *--approve*)",
+      "Bash(gh pr review *-a)",
+      "Bash(gh pr review *-a *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/no-merge-no-approve.py\"",
+            "timeout": 15,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  },
+  "attribution": {
+    "commit": "Co-authored-by: Julian Wuth <145038140+julianwuth@users.noreply.github.com>\nCo-Authored-By: Claude <noreply@anthropic.com>"
+  }
+}
